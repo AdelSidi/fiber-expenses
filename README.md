@@ -1,35 +1,35 @@
-# Dépenses Fibre
+# Fiber Expenses
 
-Application web pour la situation de dépense quotidienne du Département Fibre Optique : fiches Backbone et FTTH, consolidation, export Excel et PDF.
+Web application for the daily expense report of the Fiber Optics Department: Backbone and FTTH sheets, consolidation, Excel and PDF export.
 
-Développée par Adel Sidi M'Hamed pour le Département Fibre Optique de RIMATEL, en Mauritanie.
+Developed by Adel Sidi M'Hamed for the Fiber Optics Department of RIMATEL, Mauritania.
 
-> **Outil interne : le code source n'est pas publié.** Les captures ont été faites avec des données fictives (noms et numéros inventés).
+> **Internal tool: the source code is not published.** The screenshots were taken with fictitious data (made-up names and numbers). The interface is in French.
 
-## Aperçu
+## Overview
 
-![Fiche Backbone](captures/01-fiche-backbone.png)
-*Fiche du jour du service Backbone : membres de chaque équipe, fonction et montant.*
+![Backbone sheet](captures/01-fiche-backbone.png)
+*Daily sheet of the Backbone service: members of each team, role and amount.*
 
-![Fiche FTTH](captures/02-fiche-ftth.png)
-*Fiche du service FTTH, avec le numéro SEDAD de chaque bénéficiaire.*
+![FTTH sheet](captures/02-fiche-ftth.png)
+*FTTH service sheet, with each beneficiary's SEDAD number.*
 
 ![Consolidation](captures/03-consolidation.png)
-*Consolidation de la journée : total à transmettre à la Direction Financière, contrôles et récapitulatif.*
+*Daily consolidation: total to send to the Finance Department, checks and summary.*
 
-![Historique](captures/04-historique.png)
-*Historique du mois par service, avec l'export Excel du mois.*
+![History](captures/04-historique.png)
+*Monthly history by service, with the monthly Excel export.*
 
-## Fonctionnalités
+## Features
 
-- **Fiche quotidienne par service** : équipes de raccordement, de déploiement ou de dérangement, bénéficiaires, poteaux et autres dépenses.
-- **Équipes permanentes** enregistrées une fois : le téléphone, la fonction et le montant de chaque membre se remplissent seuls.
-- **Brouillon puis soumission** au responsable de la situation.
-- **Consolidation** des deux services, avec des contrôles : doublons, montants manquants, fiches non soumises.
-- **Export Excel au format officiel** (en-tête, cadres et signatures), fiches et récapitulatif en PDF.
-- **Historique** : totaux du mois, détail par catégorie de dépense, suivi d'un technicien.
-- **Comptes et rôles** : administrateur, agent, chef de service Backbone, chef de service FTTH.
+- **Daily sheet per service**: connection, deployment or fault-repair teams, beneficiaries, poles and other expenses.
+- **Permanent teams** saved once: each member's phone number, role and amount are filled in automatically.
+- **Draft, then submission** to the person in charge of the report.
+- **Consolidation** of both services, with checks: duplicates, missing amounts, unsubmitted sheets.
+- **Excel export in the official format** (header, borders and signatures); sheets and summary as PDF.
+- **History**: monthly totals, breakdown by expense category, tracking of a technician.
+- **Accounts and roles**: administrator, agent, Head of Backbone service, Head of FTTH service.
 
 ## Technologies
 
-Interface en une seule page HTML, CSS et JavaScript, avec SheetJS, JSZip et jsPDF pour les fichiers Excel et PDF. Serveur Python (Flask) et SQLite pour partager les données entre collègues. Tests automatisés avec Node.js.
+Single-page interface in HTML, CSS and JavaScript, with SheetJS, JSZip and jsPDF for Excel and PDF files. Python server (Flask) and SQLite to share data between colleagues. Automated tests with Node.js.
